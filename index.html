@@ -3,274 +3,137 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Malwa Diagnostic Imaging | Ultrasound & Digital X‑Ray, Ludhiana</title>
-  <meta name="description" content="Malwa Diagnostic Imaging — Ultrasound & Digital X‑Ray centre in New Vijay Nagar, near Tajpur Road, Ludhiana (141007). Call 8198800260 for appointments." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Malwa Diagnostic Imaging</title>
+
+  <link rel="icon" href="/assets/favicon.ico" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <meta name="theme-color" content="#0ea5e9" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
   <style>
-    :root { --brand:#0ea5e9; }
-    body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; }
-    /* Simple auto-scroll strip */
-    .scroll-strip { animation: scrollx 40s linear infinite; }
-    @keyframes scrollx { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-    .glass { backdrop-filter: blur(8px); background: rgba(255,255,255,0.75); }
+    :root {--brand:#0ea5e9;--brand-dark:#0284c7;--ink:#0f172a;--muted:#64748b;--card:#ffffff;--bg:#f9fafb;}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Poppins,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+    a{text-decoration:none;color:inherit}
+    .container{max-width:1140px;margin:0 auto;padding:0 20px}
+
+    header{position:sticky;top:0;z-index:100;background:#fff;box-shadow:0 2px 4px rgba(0,0,0,.05)}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:10px}
+    .brand img{height:44px;width:auto;border-radius:8px}
+    .brand .title{font-weight:700;font-size:1.2rem}
+    .brand .subtitle{font-size:.85rem;color:var(--muted)}
+    .btn{display:inline-block;padding:10px 18px;border-radius:24px;font-weight:600;transition:.2s}
+    .btn.primary{background:var(--brand);color:#fff}
+    .btn.primary:hover{background:var(--brand-dark)}
+    .btn.secondary{border:1px solid var(--brand);color:var(--brand)}
+    .btn.secondary:hover{background:var(--brand);color:#fff}
+
+    .hero{position:relative;height:75vh;display:flex;align-items:center;justify-content:center;text-align:center;background:url('/mnt/data/bb698551-76e8-417b-8da0-6fe293754aeb.png') center/cover no-repeat;color:#fff}
+    .hero::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.55)}
+    .hero-content{position:relative;z-index:1;padding:20px}
+    .hero h1{font-size:clamp(32px,6vw,56px);margin-bottom:16px}
+    .hero p{font-size:clamp(16px,2.2vw,20px);max-width:720px;margin:0 auto 28px}
+
+    section{padding:70px 20px}
+    h2.section-title{text-align:center;font-size:2rem;margin-bottom:14px;color:var(--ink)}
+    p.section-sub{text-align:center;color:var(--muted);margin-bottom:40px}
+
+    /* Appointment form */
+    form.form{background:#fff;border-radius:16px;box-shadow:0 4px 16px rgba(0,0,0,.05);padding:24px}
+    .form-grid{display:grid;gap:18px}
+    @media(min-width:768px){.form-grid{grid-template-columns:repeat(2,1fr)}}
+    .form-grid .full{grid-column:1/-1}
+    form.form input,form.form select,form.form textarea{width:100%;padding:12px;border:1px solid #e2e8f0;border-radius:10px;font:inherit}
+    form.form button{margin-top:10px}
+
+    footer{background:#0f172a;color:#e2e8f0;padding:40px 20px;text-align:center}
+    footer p{margin:6px 0}
   </style>
 </head>
-<body class="bg-slate-50 text-slate-800">
-  <!-- Top Bar -->
-  <div class="w-full bg-slate-900 text-slate-100 text-sm">
-    <div class="max-w-7xl mx-auto px-4 py-2 flex flex-wrap items-center justify-between gap-3">
-      <div>
-        📍 New Vijay Nagar, near Tajpur Road, Ludhiana — 141007
-      </div>
-      <div class="flex items-center gap-4">
-        <a href="tel:+918198800260" class="hover:underline">📞 +91 81988 00260</a>
-        <a href="mailto:astradiagnosticsxray@gmail.com" class="hover:underline">✉️ astradiagnosticsxray@gmail.com</a>
-        <a href="https://wa.me/918198800260" target="_blank" class="bg-emerald-500 px-3 py-1 rounded-md text-slate-900 font-semibold">WhatsApp</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Navbar -->
-  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-slate-200">
-    <nav class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-3 group">
-        <div class="w-10 h-10 rounded-2xl bg-sky-500 grid place-items-center text-white text-xl font-black">MI</div>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <img src="/assets/logo.png" alt="Malwa Diagnostic Imaging logo" />
         <div>
-          <div class="text-lg font-extrabold tracking-tight">Malwa Diagnostic Imaging</div>
-          <div class="text-xs text-slate-500 -mt-0.5">Ultrasound • Digital X‑Ray</div>
+          <div class="title">Malwa Diagnostic Imaging</div>
+          <div class="subtitle">Ultrasound • Digital X-ray</div>
         </div>
-      </a>
-      <div class="hidden md:flex items-center gap-6 text-sm">
-        <a href="#services" class="hover:text-sky-600">Services</a>
-        <a href="#gallery" class="hover:text-sky-600">Gallery</a>
-        <a href="#doctor" class="hover:text-sky-600">Doctor</a>
-        <a href="#contact" class="hover:text-sky-600">Contact</a>
-        <a href="#book" class="ml-2 bg-sky-500 text-white px-4 py-2 rounded-xl font-semibold hover:bg-sky-600">Book Now</a>
       </div>
-    </nav>
+      <a class="btn primary" href="#appointment">Book Appointment</a>
+    </div>
   </header>
 
-  <!-- Hero -->
-  <section class="relative overflow-hidden">
-    <div class="absolute inset-0 bg-gradient-to-br from-sky-50 via-sky-100 to-white"></div>
-    <div class="max-w-7xl mx-auto px-4 py-16 md:py-24 relative">
-      <div class="grid md:grid-cols-2 gap-10 items-center">
-        <div>
-          <h1 class="text-3xl md:text-5xl font-black leading-tight tracking-tight">
-            Precise Imaging. Clear Answers.
-          </h1>
-          <p class="mt-4 text-lg text-slate-600 max-w-prose">
-            High‑quality <span class="font-semibold">Ultrasound</span> and <span class="font-semibold">Digital X‑Ray</span> services in Ludhiana. Fast reports, ethical practice, and patient‑first care.
-          </p>
-          <div class="mt-6 flex flex-wrap gap-3">
-            <a href="#book" class="bg-sky-500 hover:bg-sky-600 text-white px-5 py-3 rounded-2xl font-semibold">Book Ultrasound/X‑Ray</a>
-            <a href="tel:+918198800260" class="px-5 py-3 rounded-2xl font-semibold border border-slate-300 hover:border-slate-400">Call: 81988 00260</a>
-            <a href="https://wa.me/918198800260?text=Hello%20Malwa%20Diagnostic%20Imaging%2C%20I%20want%20to%20book%20an%20appointment." target="_blank" class="px-5 py-3 rounded-2xl font-semibold border border-emerald-300 hover:bg-emerald-50">WhatsApp Us</a>
-          </div>
-          <ul class="mt-6 grid grid-cols-2 gap-3 text-sm text-slate-600">
-            <li class="flex items-center gap-2">✅ NABH‑style reporting discipline</li>
-            <li class="flex items-center gap-2">✅ Fast digital delivery</li>
-            <li class="flex items-center gap-2">✅ Radiation‑safe X‑Ray</li>
-            <li class="flex items-center gap-2">✅ PC‑PNDT compliant USG</li>
-          </ul>
-        </div>
-        <div class="relative">
-          <img alt="Ultrasound room" class="w-full h-72 md:h-96 object-cover rounded-3xl shadow-xl"
-               src="https://images.unsplash.com/photo-1631815585361-ff1a6d8a9f33?q=80&w=1600&auto=format&fit=crop" />
-          <div class="absolute -bottom-6 -left-6 md:-bottom-8 md:-left-8 bg-white shadow-xl rounded-2xl p-4 w-[85%] glass">
-            <div class="text-xs text-slate-500">Featured Service</div>
-            <div class="font-semibold">High‑Resolution Ultrasound</div>
-            <div class="text-sm text-slate-600">Obstetrics | Abdomen | MSK | Small Parts</div>
-          </div>
-        </div>
-      </div>
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Fast, Accurate & Compassionate Imaging Care</h1>
+      <p>Ultrasound and Digital X‑ray services with clear reports and quick turnaround. Radiologist-led diagnostics you can trust.</p>
+      <a class="btn primary" href="tel:+918198800260">Call Now</a>
+      <a class="btn secondary" href="#services">View Services</a>
     </div>
   </section>
 
-  <!-- Services -->
-  <section id="services" class="py-16 bg-white">
-    <div class="max-w-7xl mx-auto px-4">
-      <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight">Our Services</h2>
-      <p class="text-slate-600 mt-2">Comprehensive imaging with clear, structured reports.</p>
-      <div class="grid md:grid-cols-3 gap-6 mt-8">
-        <!-- Card 1 -->
-        <article class="rounded-2xl border border-slate-200 p-6 hover:shadow-lg transition">
-          <div class="text-sky-600 text-3xl">🩺</div>
-          <h3 class="mt-3 font-bold text-lg">Ultrasound</h3>
-          <p class="text-slate-600 text-sm mt-2">Abdomen, Pelvis, Obstetrics (Level II), Thyroid, Breast, Scrotal, MSK, Doppler.</p>
-        </article>
-        <!-- Card 2 -->
-        <article class="rounded-2xl border border-slate-200 p-6 hover:shadow-lg transition">
-          <div class="text-sky-600 text-3xl">🩻</div>
-          <h3 class="mt-3 font-bold text-lg">Digital X‑Ray</h3>
-          <p class="text-slate-600 text-sm mt-2">Low‑dose, high‑clarity imaging with fast turnaround. Chest, Spine, Limbs & more.</p>
-        </article>
-        <!-- Card 3 -->
-        <article class="rounded-2xl border border-slate-200 p-6 hover:shadow-lg transition">
-          <div class="text-sky-600 text-3xl">📄</div>
-          <h3 class="mt-3 font-bold text-lg">Structured Reports</h3>
-          <p class="text-slate-600 text-sm mt-2">Professional, templated reports with signature and standard disclaimers when requested.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Image Strip / Gallery -->
-  <section id="gallery" class="py-16 bg-slate-50">
-    <div class="max-w-7xl mx-auto px-4">
-      <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight">Centre Gallery</h2>
-      <p class="text-slate-600 mt-2">Ultrasound & Digital X‑Ray — replace these images with your own later.</p>
-
-      <!-- Scrolling strip -->
-      <div class="relative overflow-hidden rounded-2xl border border-slate-200 mt-6">
-        <div class="flex w-[200%] scroll-strip">
-          <!-- Repeat the same row twice for seamless loop -->
-          <div class="flex w-1/2">
-            <img class="h-56 w-1/3 object-cover" alt="Ultrasound console" src="https://images.unsplash.com/photo-1624984953501-786ef3e91e4a?q=80&w=1600&auto=format&fit=crop" />
-            <img class="h-56 w-1/3 object-cover" alt="X‑Ray room" src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1600&auto=format&fit=crop" />
-            <img class="h-56 w-1/3 object-cover" alt="Waiting area" src="https://images.unsplash.com/photo-1589758346623-cd3e5f25cf9b?q=80&w=1600&auto=format&fit=crop" />
-          </div>
-          <div class="flex w-1/2">
-            <img class="h-56 w-1/3 object-cover" alt="Ultrasound console" src="https://images.unsplash.com/photo-1624984953501-786ef3e91e4a?q=80&w=1600&auto=format&fit=crop" />
-            <img class="h-56 w-1/3 object-cover" alt="X‑Ray room" src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1600&auto=format&fit=crop" />
-            <img class="h-56 w-1/3 object-cover" alt="Waiting area" src="https://images.unsplash.com/photo-1589758346623-cd3e5f25cf9b?q=80&w=1600&auto=format&fit=crop" />
-          </div>
+  <!-- Appointment Section -->
+  <section id="appointment">
+    <div class="container">
+      <h2 class="section-title">Book an Appointment</h2>
+      <p class="section-sub">Quick request—our team will call/WhatsApp to confirm your slot.</p>
+      <form class="form" action="https://formspree.io/f/mnnzybor" method="POST">
+        <!-- Formspree enhancements -->
+        <input type="hidden" name="_subject" value="New Appointment Request – Malwa Diagnostic Imaging">
+        <input type="hidden" name="source" value="Website Home">
+        <!-- Honeypot to reduce spam -->
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute; left:-10000px; height:1px; width:1px;" aria-hidden="true">
+        <div class="form-grid">
+          <div><label>Full Name*<input name="name" required placeholder="Your name" /></label></div>
+          <div><label>WhatsApp / Phone*<input name="phone" required placeholder="e.g. 8198800260" pattern="[0-9+\-\s]{8,15}" /></label></div>
+          <div><label>Email<input type="email" name="email" placeholder="you@example.com" /></label></div>
+          <div><label>Preferred Service*<select name="service" required><option value="" disabled selected>Select a service</option><option>Ultrasound – Abdomen/Pelvis</option><option>Ultrasound – Obstetric (Level II)</option><option>Digital X‑ray</option><option>Other / Not sure</option></select></label></div>
+          <div><label>Preferred Date*<input type="date" name="date" required /></label></div>
+          <div><label>Preferred Time<input type="time" name="time" /></label></div>
+          <div class="full"><label>Message / Clinical Notes<textarea name="message" rows="4" placeholder="Any symptoms, doctor referral, or specific request"></textarea></label><small>By submitting, you agree to be contacted for scheduling and confirmation.</small></div>
         </div>
-      </div>
-
-      <div class="mt-4 text-sm text-slate-500">Tip: To use your own photos, replace the image <code>src</code> URLs above.</div>
+        <button class="btn primary" type="submit">Request Appointment</button>
+        <a class="btn secondary" href="https://wa.me/918198800260" target="_blank" rel="noopener">WhatsApp Us</a>
+      <p class="thankyou-msg" style="display:none;color:green;font-weight:600;margin-top:10px">Thank you! Your request has been submitted.</p>
+      </form>
+      <script>
+        // Handle Formspree response with fetch for inline thank-you
+        const form=document.querySelector('#appointment form');
+        if(form){
+          form.addEventListener('submit',async e=>{
+            e.preventDefault();
+            const data=new FormData(form);
+            try{
+              const r=await fetch(form.action,{method:'POST',body:data,headers:{'Accept':'application/json'}});
+              if(r.ok){
+                form.querySelector('.thankyou-msg').style.display='block';
+                form.reset();
+              } else {
+                alert('There was a problem submitting the form.');
+              }
+            }catch(err){
+              alert('Network error.');
+            }
+          });
+        }
+      </script>
     </div>
   </section>
 
-  <!-- Doctor -->
-  <section id="doctor" class="py-16 bg-white">
-    <div class="max-w-7xl mx-auto px-4">
-      <div class="grid md:grid-cols-2 gap-8 items-center">
-        <img class="w-full h-80 object-cover rounded-3xl shadow-lg" alt="Consultant Radiologist" src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?q=80&w=1600&auto=format&fit=crop" />
-        <div>
-          <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight">Your Radiologist</h2>
-          <p class="mt-4">
-            <span class="font-bold">Dr. Harpreet Singh Saini, DMRD, DNB</span><br/>
-            Consultant Radiologist · PMC 31173
-          </p>
-          <p class="text-slate-600 mt-3">Committed to accurate, ethical reporting with a focus on patient safety and clear communication with referring clinicians.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Booking / Contact -->
-  <section id="book" class="py-16 bg-slate-50">
-    <div class="max-w-7xl mx-auto px-4">
-      <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight">Book an Appointment</h2>
-      <div class="grid md:grid-cols-2 gap-8 mt-6">
-        <!-- Form -->
-        <form id="apptForm" class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-          <div class="grid grid-cols-1 gap-4">
-            <div>
-              <label class="text-sm text-slate-600">Full Name</label>
-              <input required class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-sky-400" name="name" placeholder="Your name" />
-            </div>
-            <div>
-              <label class="text-sm text-slate-600">Phone</label>
-              <input required class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2" name="phone" placeholder="10‑digit mobile" />
-            </div>
-            <div>
-              <label class="text-sm text-slate-600">Service</label>
-              <select class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2" name="service">
-                <option>Ultrasound</option>
-                <option>Digital X‑Ray</option>
-                <option>Doppler</option>
-                <option>Other</option>
-              </select>
-            </div>
-            <div>
-              <label class="text-sm text-slate-600">Preferred Date</label>
-              <input type="date" class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2" name="date" />
-            </div>
-            <div>
-              <label class="text-sm text-slate-600">Message</label>
-              <textarea class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2" rows="3" name="msg" placeholder="Any details you'd like to share"></textarea>
-            </div>
-            <button class="mt-2 bg-sky-500 hover:bg-sky-600 text-white px-5 py-3 rounded-2xl font-semibold w-max">Send via WhatsApp</button>
-          </div>
-          <p class="mt-3 text-xs text-slate-500">This opens WhatsApp with your details pre‑filled. We reply quickly during working hours.</p>
-        </form>
-
-        <!-- Map & Contacts -->
-        <div class="space-y-4">
-          <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
-            <iframe title="Map to Malwa Diagnostic Imaging" class="w-full h-80" loading="lazy" allowfullscreen
-              src="https://www.google.com/maps?q=New+Vijay+Nagar,+near+Tajpur+Road,+Ludhiana+141007&output=embed"></iframe>
-          </div>
-          <div class="rounded-2xl border border-slate-200 bg-white p-6">
-            <h3 class="font-bold text-lg">Contact</h3>
-            <div class="mt-2 text-slate-700">New Vijay Nagar, near Tajpur Road, Ludhiana — 141007</div>
-            <div class="mt-1"><a class="text-sky-600 hover:underline" href="tel:+918198800260">📞 +91 81988 00260</a></div>
-            <div class="mt-1"><a class="text-sky-600 hover:underline" href="mailto:astradiagnosticsxray@gmail.com">✉️ astradiagnosticsxray@gmail.com</a></div>
-            <div class="mt-3 flex gap-3">
-              <a href="https://wa.me/918198800260" target="_blank" class="bg-emerald-500 text-slate-900 font-semibold px-4 py-2 rounded-xl">WhatsApp</a>
-              <a href="tel:+918198800260" class="border border-slate-300 px-4 py-2 rounded-xl font-semibold">Call Now</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <footer id="contact" class="border-t border-slate-200 bg-white">
-    <div class="max-w-7xl mx-auto px-4 py-10 grid md:grid-cols-2 gap-6 items-center">
-      <div>
-        <div class="text-lg font-extrabold">Malwa Diagnostic Imaging</div>
-        <div class="text-sm text-slate-600">Ultrasound • Digital X‑Ray — Ludhiana</div>
-      </div>
-      <div class="text-sm text-slate-500 md:text-right">
-        © <span id="yr"></span> Malwa Diagnostic Imaging. All rights reserved.
-      </div>
-    </div>
+  <footer>
+    <p>© <span id="year"></span> Malwa Diagnostic Imaging</p>
+    <p>New Vijay Nagar, Ramesh Nagar, Ludhiana, Punjab 141008</p>
+    <p>Phone: +91 81988 00260</p>
   </footer>
 
-  <!-- JSON‑LD for LocalBusiness -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "MedicalClinic",
-    "name": "Malwa Diagnostic Imaging",
-    "description": "Ultrasound & Digital X‑Ray centre in Ludhiana",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "New Vijay Nagar, near Tajpur Road",
-      "addressLocality": "Ludhiana",
-      "postalCode": "141007",
-      "addressCountry": "IN"
-    },
-    "email": "astradiagnosticsxray@gmail.com",
-    "telephone": "+91 8198800260",
-    "url": "",
-    "medicalSpecialty": ["Radiology"],
-    "areaServed": "Ludhiana"
-  }
-  </script>
-
-  <!-- WhatsApp form handler -->
   <script>
-    document.getElementById('yr').textContent = new Date().getFullYear();
-    const form = document.getElementById('apptForm');
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const data = new FormData(form);
-      const name = encodeURIComponent(data.get('name'));
-      const phone = encodeURIComponent(data.get('phone'));
-      const service = encodeURIComponent(data.get('service'));
-      const date = encodeURIComponent(data.get('date'));
-      const msg = encodeURIComponent(data.get('msg'));
-      const text = `Hello Malwa Diagnostic Imaging,%0A%0AName: ${name}%0APhone: ${phone}%0AService: ${service}%0APreferred Date: ${date}%0AMessage: ${msg}`;
-      const url = `https://wa.me/918198800260?text=${text}`;
-      window.open(url, '_blank');
-    });
+    document.getElementById('year').textContent=new Date().getFullYear();
   </script>
 </body>
 </html>
+
